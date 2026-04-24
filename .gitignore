@@ -9,3 +9,6 @@ wheels/
 
 # Virtual environments
 .venv
+
+# SQLite databases (runtime / test artifacts)
+*.db
