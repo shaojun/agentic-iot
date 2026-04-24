@@ -1,0 +1,18 @@
+[project]
+name = "agentic-iot"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "openai-agents>=0.14.5",
+    "fastapi[standard]>=0.115.0",
+    "sqlalchemy>=2.0.0",
+    "paho-mqtt>=2.0.0",
+    "python-jose[cryptography]>=3.3.0",
+    "bcrypt>=4.0.0",
+    "mcp[cli]>=1.0.0",
+    "RestrictedPython>=7.0",
+    "python-dotenv>=1.0.0",
+    "aiofiles>=23.0.0",
+]
